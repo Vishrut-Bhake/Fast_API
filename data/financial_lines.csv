@@ -1,0 +1,209 @@
+statement,year,section,subgroup,item,kind,amount,sort_order
+income,2015,Cost of Sales,,COS - Commissions,cos,414910.63,1
+income,2015,Cost of Sales,,COS - Equipment,cos,27909.2,2
+income,2015,Cost of Sales,,COS - Labor Burden,cos,30910.15,3
+income,2015,Cost of Sales,,COS - Materials,cos,685966.31,4
+income,2015,Cost of Sales,,COS - Other Costs,cos,171245.17,5
+income,2015,Cost of Sales,,COS - Prize Fund,cos,107060.9,6
+income,2015,Cost of Sales,,COS - Prize Fund Constr.,cos,82056.05,7
+income,2015,Cost of Sales,,COS - Referral Fund,cos,20032.69,8
+income,2015,Cost of Sales,,COS - Repair Fund,cos,36305.3,9
+income,2015,Operating Expenses,,Advertising,expense,296062.28,10
+income,2015,Operating Expenses,,Salaries & Wages,expense,822694.95,11
+income,2015,Operating Expenses,,Rent,expense,183655.53,12
+income,2015,Operating Expenses,,Utilities,expense,98504.87,13
+income,2015,Operating Expenses,,Depreciation,expense,213105.42,14
+income,2015,Operating Expenses,,Interest,expense,73991.71,15
+income,2015,Operating Expenses,,Income Taxes,expense,283436.02,16
+income,2016,Cost of Sales,,COS - Commissions,cos,511007.04,1
+income,2016,Cost of Sales,,COS - Equipment,cos,37878.57,2
+income,2016,Cost of Sales,,COS - Labor Burden,cos,35301.7,3
+income,2016,Cost of Sales,,COS - Materials,cos,851180.07,4
+income,2016,Cost of Sales,,COS - Other Costs,cos,215769.97,5
+income,2016,Cost of Sales,,COS - Prize Fund,cos,115914.08,6
+income,2016,Cost of Sales,,COS - Prize Fund Constr.,cos,111774.21,7
+income,2016,Cost of Sales,,COS - Referral Fund,cos,22201.82,8
+income,2016,Cost of Sales,,COS - Repair Fund,cos,43056.08,9
+income,2016,Operating Expenses,,Advertising,expense,321080.6,10
+income,2016,Operating Expenses,,Salaries & Wages,expense,1003018.41,11
+income,2016,Operating Expenses,,Rent,expense,246424.4,12
+income,2016,Operating Expenses,,Utilities,expense,108485.49,13
+income,2016,Operating Expenses,,Depreciation,expense,235553.14,14
+income,2016,Operating Expenses,,Interest,expense,95283.94,15
+income,2016,Operating Expenses,,Income Taxes,expense,338783.61,16
+income,2017,Cost of Sales,,COS - Commissions,cos,523554.49,1
+income,2017,Cost of Sales,,COS - Equipment,cos,33017.77,2
+income,2017,Cost of Sales,,COS - Labor Burden,cos,32994.7,3
+income,2017,Cost of Sales,,COS - Materials,cos,851344.72,4
+income,2017,Cost of Sales,,COS - Other Costs,cos,212426.3,5
+income,2017,Cost of Sales,,COS - Prize Fund,cos,130744.53,6
+income,2017,Cost of Sales,,COS - Prize Fund Constr.,cos,104510.02,7
+income,2017,Cost of Sales,,COS - Referral Fund,cos,24533.81,8
+income,2017,Cost of Sales,,COS - Repair Fund,cos,47790.39,9
+income,2017,Operating Expenses,,Advertising,expense,347326.15,10
+income,2017,Operating Expenses,,Salaries & Wages,expense,1149353.57,11
+income,2017,Operating Expenses,,Rent,expense,250810.33,12
+income,2017,Operating Expenses,,Utilities,expense,114432.55,13
+income,2017,Operating Expenses,,Depreciation,expense,244800.78,14
+income,2017,Operating Expenses,,Interest,expense,96970.38,15
+income,2017,Operating Expenses,,Income Taxes,expense,388961.76,16
+income,2018,Cost of Sales,,COS - Commissions,cos,614046.17,1
+income,2018,Cost of Sales,,COS - Equipment,cos,39223.53,2
+income,2018,Cost of Sales,,COS - Labor Burden,cos,44894.45,3
+income,2018,Cost of Sales,,COS - Materials,cos,945797.85,4
+income,2018,Cost of Sales,,COS - Other Costs,cos,228310.16,5
+income,2018,Cost of Sales,,COS - Prize Fund,cos,157913.5,6
+income,2018,Cost of Sales,,COS - Prize Fund Constr.,cos,114329.35,7
+income,2018,Cost of Sales,,COS - Referral Fund,cos,27246.91,8
+income,2018,Cost of Sales,,COS - Repair Fund,cos,49581.19,9
+income,2018,Operating Expenses,,Advertising,expense,423388.29,10
+income,2018,Operating Expenses,,Salaries & Wages,expense,1293845.53,11
+income,2018,Operating Expenses,,Rent,expense,277060.12,12
+income,2018,Operating Expenses,,Utilities,expense,146789.17,13
+income,2018,Operating Expenses,,Depreciation,expense,262899.8,14
+income,2018,Operating Expenses,,Interest,expense,113495.12,15
+income,2018,Operating Expenses,,Income Taxes,expense,417338.71,16
+balance,2015,Current Assets,,Cash,asset,11875,1
+balance,2015,Current Assets,,Accounts receivable,asset,4216,2
+balance,2015,Current Assets,,Inventory,asset,2146,3
+balance,2015,Current Assets,,Prepaid expenses,asset,355,4
+balance,2015,Current Assets,,Short-term investments,asset,255,5
+balance,2015,Fixed (Long-Term) Assets,,Long-term investments,asset,1209,6
+balance,2015,Fixed (Long-Term) Assets,,"Property, plant, and equipment",asset,15341,7
+balance,2015,Fixed (Long-Term) Assets,,(Less accumulated depreciation),asset,-2199,8
+balance,2015,Fixed (Long-Term) Assets,,Intangible assets,asset,2216,9
+balance,2015,Other Assets,,Deferred income tax,asset,180,10
+balance,2015,Other Assets,,Other,asset,280,11
+balance,2015,Current Liabilities,,Accounts payable,liability,4480,12
+balance,2015,Current Liabilities,,Accrued expenses,liability,2290,13
+balance,2015,Current Liabilities,,Short-term notes,liability,3120,14
+balance,2015,Current Liabilities,,Current portion of long-term debt,liability,1900,15
+balance,2015,Long-Term Liabilities,,Long-term debt,liability,3050,16
+balance,2015,Long-Term Liabilities,,Deferred taxes,liability,815,17
+balance,2015,Owner's Equity,,Paid-in capital,equity,8000,18
+balance,2015,Owner's Equity,,Retained earnings,equity,12219,19
+balance,2016,Current Assets,,Cash,asset,11876,1
+balance,2016,Current Assets,,Accounts receivable,asset,4217,2
+balance,2016,Current Assets,,Inventory,asset,2147,3
+balance,2016,Current Assets,,Prepaid expenses,asset,356,4
+balance,2016,Current Assets,,Short-term investments,asset,256,5
+balance,2016,Fixed (Long-Term) Assets,,Long-term investments,asset,1210,6
+balance,2016,Fixed (Long-Term) Assets,,"Property, plant, and equipment",asset,15342,7
+balance,2016,Fixed (Long-Term) Assets,,(Less accumulated depreciation),asset,-2198,8
+balance,2016,Fixed (Long-Term) Assets,,Intangible assets,asset,2217,9
+balance,2016,Other Assets,,Deferred income tax,asset,181,10
+balance,2016,Other Assets,,Other,asset,281,11
+balance,2016,Current Liabilities,,Accounts payable,liability,4490,12
+balance,2016,Current Liabilities,,Accrued expenses,liability,2295,13
+balance,2016,Current Liabilities,,Short-term notes,liability,3110,14
+balance,2016,Current Liabilities,,Current portion of long-term debt,liability,1900,15
+balance,2016,Long-Term Liabilities,,Long-term debt,liability,3025,16
+balance,2016,Long-Term Liabilities,,Deferred taxes,liability,818,17
+balance,2016,Owner's Equity,,Paid-in capital,equity,8000,18
+balance,2016,Owner's Equity,,Retained earnings,equity,12247,19
+balance,2017,Current Assets,,Cash,asset,11877,1
+balance,2017,Current Assets,,Accounts receivable,asset,4218,2
+balance,2017,Current Assets,,Inventory,asset,2148,3
+balance,2017,Current Assets,,Prepaid expenses,asset,357,4
+balance,2017,Current Assets,,Short-term investments,asset,257,5
+balance,2017,Fixed (Long-Term) Assets,,Long-term investments,asset,1211,6
+balance,2017,Fixed (Long-Term) Assets,,"Property, plant, and equipment",asset,15343,7
+balance,2017,Fixed (Long-Term) Assets,,(Less accumulated depreciation),asset,-2197,8
+balance,2017,Fixed (Long-Term) Assets,,Intangible assets,asset,2218,9
+balance,2017,Other Assets,,Deferred income tax,asset,182,10
+balance,2017,Other Assets,,Other,asset,282,11
+balance,2017,Current Liabilities,,Accounts payable,liability,4500,12
+balance,2017,Current Liabilities,,Accrued expenses,liability,2300,13
+balance,2017,Current Liabilities,,Short-term notes,liability,3106,14
+balance,2017,Current Liabilities,,Current portion of long-term debt,liability,1900,15
+balance,2017,Long-Term Liabilities,,Long-term debt,liability,3000,16
+balance,2017,Long-Term Liabilities,,Deferred taxes,liability,822,17
+balance,2017,Owner's Equity,,Paid-in capital,equity,8000,18
+balance,2017,Owner's Equity,,Retained earnings,equity,12268,19
+balance,2018,Current Assets,,Cash,asset,11879,1
+balance,2018,Current Assets,,Accounts receivable,asset,4220,2
+balance,2018,Current Assets,,Inventory,asset,2150,3
+balance,2018,Current Assets,,Prepaid expenses,asset,359,4
+balance,2018,Current Assets,,Short-term investments,asset,259,5
+balance,2018,Fixed (Long-Term) Assets,,Long-term investments,asset,1213,6
+balance,2018,Fixed (Long-Term) Assets,,"Property, plant, and equipment",asset,15344,7
+balance,2018,Fixed (Long-Term) Assets,,(Less accumulated depreciation),asset,-2195,8
+balance,2018,Fixed (Long-Term) Assets,,Intangible assets,asset,2220,9
+balance,2018,Other Assets,,Deferred income tax,asset,184,10
+balance,2018,Other Assets,,Other,asset,284,11
+balance,2018,Current Liabilities,,Accounts payable,liability,4510,12
+balance,2018,Current Liabilities,,Accrued expenses,liability,2310,13
+balance,2018,Current Liabilities,,Short-term notes,liability,3100,14
+balance,2018,Current Liabilities,,Current portion of long-term debt,liability,1900,15
+balance,2018,Long-Term Liabilities,,Long-term debt,liability,2975,16
+balance,2018,Long-Term Liabilities,,Deferred taxes,liability,826,17
+balance,2018,Owner's Equity,,Paid-in capital,equity,8000,18
+balance,2018,Owner's Equity,,Retained earnings,equity,12296,19
+cashflow,2015,Operations,Cash receipts from,Cash receipts from customers,in,797180,1
+cashflow,2015,Operations,Cash paid for,Inventory purchases,out,303600,2
+cashflow,2015,Operations,Cash paid for,General operating expenses,out,128800,3
+cashflow,2015,Operations,Cash paid for,Wage expenses,out,141450,4
+cashflow,2015,Operations,Cash paid for,Interest,out,15525,5
+cashflow,2015,Operations,Cash paid for,Income taxes,out,37720,6
+cashflow,2015,Investing,Cash receipts from,Sale of property and equipment,in,38640,7
+cashflow,2015,Investing,Cash receipts from,Collection of principal on loans,in,0,8
+cashflow,2015,Investing,Cash receipts from,Sale of investment securities,in,0,9
+cashflow,2015,Investing,Cash paid for,Purchase of property and equipment,out,86250,10
+cashflow,2015,Investing,Cash paid for,Making loans to other entities,out,0,11
+cashflow,2015,Investing,Cash paid for,Purchase of investment securities,out,0,12
+cashflow,2015,Financing,Cash receipts from,Issuance of stock,in,23000,13
+cashflow,2015,Financing,Cash receipts from,Borrowing,in,40400,14
+cashflow,2015,Financing,Cash paid for,Repurchase of stock,out,26400,15
+cashflow,2015,Financing,Cash paid for,Repayment of loans,out,42300,16
+cashflow,2015,Financing,Cash paid for,Dividends,out,31680,17
+cashflow,2016,Operations,Cash receipts from,Cash receipts from customers,in,916757,1
+cashflow,2016,Operations,Cash paid for,Inventory purchases,out,349100,2
+cashflow,2016,Operations,Cash paid for,General operating expenses,out,148120,3
+cashflow,2016,Operations,Cash paid for,Wage expenses,out,162668,4
+cashflow,2016,Operations,Cash paid for,Interest,out,17854,5
+cashflow,2016,Operations,Cash paid for,Income taxes,out,43378,6
+cashflow,2016,Investing,Cash receipts from,Sale of property and equipment,in,44436,7
+cashflow,2016,Investing,Cash receipts from,Collection of principal on loans,in,0,8
+cashflow,2016,Investing,Cash receipts from,Sale of investment securities,in,0,9
+cashflow,2016,Investing,Cash paid for,Purchase of property and equipment,out,99188,10
+cashflow,2016,Investing,Cash paid for,Making loans to other entities,out,0,11
+cashflow,2016,Investing,Cash paid for,Purchase of investment securities,out,0,12
+cashflow,2016,Financing,Cash receipts from,Issuance of stock,in,26450,13
+cashflow,2016,Financing,Cash receipts from,Borrowing,in,46460,14
+cashflow,2016,Financing,Cash paid for,Repurchase of stock,out,30360,15
+cashflow,2016,Financing,Cash paid for,Repayment of loans,out,48645,16
+cashflow,2016,Financing,Cash paid for,Dividends,out,36432,17
+cashflow,2017,Operations,Cash receipts from,Cash receipts from customers,in,1054271,1
+cashflow,2017,Operations,Cash paid for,Inventory purchases,out,401511,2
+cashflow,2017,Operations,Cash paid for,General operating expenses,out,170338,3
+cashflow,2017,Operations,Cash paid for,Wage expenses,out,187068,4
+cashflow,2017,Operations,Cash paid for,Interest,out,20532,5
+cashflow,2017,Operations,Cash paid for,Income taxes,out,49885,6
+cashflow,2017,Investing,Cash receipts from,Sale of property and equipment,in,51101,7
+cashflow,2017,Investing,Cash receipts from,Collection of principal on loans,in,0,8
+cashflow,2017,Investing,Cash receipts from,Sale of investment securities,in,0,9
+cashflow,2017,Investing,Cash paid for,Purchase of property and equipment,out,114066,10
+cashflow,2017,Investing,Cash paid for,Making loans to other entities,out,0,11
+cashflow,2017,Investing,Cash paid for,Purchase of investment securities,out,0,12
+cashflow,2017,Financing,Cash receipts from,Issuance of stock,in,30418,13
+cashflow,2017,Financing,Cash receipts from,Borrowing,in,53429,14
+cashflow,2017,Financing,Cash paid for,Repurchase of stock,out,34914,15
+cashflow,2017,Financing,Cash paid for,Repayment of loans,out,55942,16
+cashflow,2017,Financing,Cash paid for,Dividends,out,41897,17
+cashflow,2018,Operations,Cash receipts from,Cash receipts from customers,in,1212411,1
+cashflow,2018,Operations,Cash paid for,Inventory purchases,out,461738,2
+cashflow,2018,Operations,Cash paid for,General operating expenses,out,195889,3
+cashflow,2018,Operations,Cash paid for,Wage expenses,out,215128,4
+cashflow,2018,Operations,Cash paid for,Interest,out,23612,5
+cashflow,2018,Operations,Cash paid for,Income taxes,out,57367,6
+cashflow,2018,Investing,Cash receipts from,Sale of property and equipment,in,58767,7
+cashflow,2018,Investing,Cash receipts from,Collection of principal on loans,in,0,8
+cashflow,2018,Investing,Cash receipts from,Sale of investment securities,in,0,9
+cashflow,2018,Investing,Cash paid for,Purchase of property and equipment,out,131175,10
+cashflow,2018,Investing,Cash paid for,Making loans to other entities,out,0,11
+cashflow,2018,Investing,Cash paid for,Purchase of investment securities,out,0,12
+cashflow,2018,Financing,Cash receipts from,Issuance of stock,in,34980,13
+cashflow,2018,Financing,Cash receipts from,Borrowing,in,61215,14
+cashflow,2018,Financing,Cash paid for,Repurchase of stock,out,40000,15
+cashflow,2018,Financing,Cash paid for,Repayment of loans,out,64164,16
+cashflow,2018,Financing,Cash paid for,Dividends,out,48000,17
